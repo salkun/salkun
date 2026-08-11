@@ -1,64 +1,139 @@
-<!-- Profil GitHub - Salik Elhanan (salkun) -->
+# 👋 Welcome to My Portfolio
 
-<h1 align="center">Hi there 👋, I'm Salik Elhanan</h1>
-<h3 align="center">💻 Student • Web & Mobile Developer • Tech Enthusiast</h3>
-
----
-
-### 🌟 Tentang Saya
-
-Saya seorang mahasiswa yang menyukai pembelajaran berkelanjutan di bidang pemrograman, khususnya pengembangan aplikasi web dan mobile. Saat ini saya fokus pada:
-
-- 🌐 Pengembangan web: **Laravel & Vue.js**
-- 📱 Pengembangan Android: **Kotlin (MVVM, Room, Material Design)**
-- 🎮 Eksperimen scripting/game: **Lua (Roblox)**
-- 🤖 Integrasi AI untuk aplikasi edukasi
+Hi! I'm **Salkun**, a passionate full-stack developer and tech enthusiast from Indonesia. I love building web applications, exploring machine learning, and creating innovative solutions to solve real-world problems.
 
 ---
 
-### ⚙️ Bahasa & Tools
+## 📌 About Me
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,vue,kotlin,androidstudio,git,github,vscode,sqlite,mysql,lua" />
-</p>
+I'm a dedicated developer with experience in multiple programming languages and frameworks. My journey spans from web development to backend systems and machine learning projects. I believe in continuous learning and pushing the boundaries of what's possible with technology.
 
----
-
-### 🚀 Proyek Terpilih
-
-- 🎓 StudyTime — Aplikasi Android untuk mengatur jadwal belajar dan meningkatkan fokus
-- 🧭 Museum Explorer — Eksplorasi koleksi museum melalui aplikasi Android
-- 💬 JejakMu (Konseling App) — Sistem pendataan & konseling siswa berbasis Laravel
-- 🌿 GreenSaver (Bank Sampah) — Website pengelolaan data nasabah bank sampah
-
-(Link proyek di-repo masih placeholder — tambahkan tautan repo jika ingin ditampilkan)
+- 🎓 **Background**: Full-stack development & machine learning
+- 🌍 **Location**: Indonesia
+- 💻 **Currently Exploring**: Backend systems, AI/ML, and modern web frameworks
+- 🎯 **Goal**: Build impactful applications that make a difference
 
 ---
 
-### 📊 Statistik GitHub
+## 🛠️ Skills & Technologies
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=salikelhanan&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=salikelhanan&layout=compact&theme=tokyonight" alt="Top Languages" height="165"/>
-</p>
+### **Frontend**
+- HTML5 & CSS3
+- JavaScript / TypeScript
+- Vue.js
+- Responsive Design & UI/UX
+
+### **Backend & Databases**
+- PHP & Laravel (Blade templates)
+- Python
+- Database Design & Management
+- RESTful APIs
+
+### **Mobile Development**
+- Java
+- Kotlin
+
+### **Machine Learning & Data Science**
+- Python (NumPy, Pandas, Scikit-learn)
+- Jupyter Notebook
+- Model Training & Evaluation
+- Computer Vision (Face Detection, Object Detection)
+
+### **Tools & Platforms**
+- Git & GitHub
+- Database Management
+- Linux/Unix
+- Command-line Tools
+
+### **Other Skills**
+- System Design
+- Problem Solving
+- Security & Bug Hunting
+- Full-stack Project Management
 
 ---
 
-### 📫 Hubungi Saya
+## 🚀 Featured Projects
 
-- GitHub: [@salikelhanan](https://github.com/salkun)
-- Email: elhanansalik@gmail.com
-- Instagram: [@salik.codes](https://instagram.com/salikelhanan)
-- Portfolio: [salikelhanan.dev](https://portofolio-opal-tau.vercel.app/)
+### 1. **Perpus Fullday**
+📚 **Digital Library Management System**
+- **Tech Stack**: Vue.js, Database
+- **Description**: A comprehensive library management system designed for educational institutions
+- **Repository**: [salkun/perpus-fullday](https://github.com/salkun/perpus-fullday)
+
+### 2. **EduSphere**
+🎓 **Educational Platform**
+- **Tech Stack**: Laravel (Blade), PHP
+- **Description**: A full-featured educational platform for online learning and course management
+- **Repository**: [salkun/edusphere](https://github.com/salkun/edusphere)
+
+### 3. **Company Management System**
+🏢 **Enterprise Application**
+- **Tech Stack**: Laravel (Blade), PHP
+- **Description**: Comprehensive system for managing company operations and workflows
+- **Repository**: [salkun/company](https://github.com/salkun/company)
+
+### 4. **School Backend API**
+🖥️ **Backend System**
+- **Tech Stack**: Python
+- **Description**: Robust backend system for school management and data processing
+- **Repository**: [salkun/school-backend](https://github.com/salkun/school-backend)
+
+### 5. **Konseling App**
+💬 **Counseling Application**
+- **Tech Stack**: JavaScript
+- **Description**: Interactive web application for counseling sessions and communication
+- **Repository**: [salkun/Konseling-App](https://github.com/salkun/Konseling-App)
 
 ---
 
-### 💡 Filosofi
+## 🤖 Machine Learning & AI Projects
 
-> "Kode yang bagus bukan hanya berjalan, tapi juga dapat dibaca dan dipelajari." 😄
-
-Jika kamu tertarik berkolaborasi atau ingin berdiskusi, jangan ragu menghubungi saya.
+- **Face Mask Detection** - Deep learning model for detecting face masks in images
+- **Web Cam Object Detection** - Real-time object detection using webcam
+- **Predictive Models** - Various machine learning projects (ML2, CHURN prediction)
 
 ---
 
-⭐ Jika kamu suka proyek-proyek saya, beri bintang ya — terima kasih sudah mampir!
+## 📊 Other Notable Projects
+
+- **BugHunter** - CLI tool for web security and vulnerability scanning
+- **Various Web Applications** - HTML, CSS, JavaScript projects
+- **System Applications** - PENDATAAN, PENCATATAN, SURAT, Stock Opname systems
+- **Mobile Apps** - Kotlin-based mobile applications
+
+---
+
+## 📈 Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=salkun&show_icons=true&theme=dark)
+
+---
+
+## 🔗 Connect with Me
+
+- 💼 **GitHub**: [github.com/salkun](https://github.com/salkun)
+- 📧 **Email**: [Your Email Here]
+- 🔗 **LinkedIn**: [Your LinkedIn Here]
+- 🌐 **Portfolio Website**: [Your Website Here]
+
+---
+
+## 💡 What I'm Learning
+
+- Advanced system architecture & microservices
+- Cloud deployment & DevOps
+- Advanced ML techniques
+- Modern frontend frameworks
+
+---
+
+## 📝 License
+
+This portfolio is open for inspiration! Feel free to explore my projects and learn from them.
+
+**Last Updated**: August 2026
+
+---
+
+*Made with ❤️ by Salkun*
